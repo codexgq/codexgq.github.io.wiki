@@ -1,3 +1,3 @@
 
 ***
-`Copyright © 2021 - codexgq, Inc.`
+Copyright © 2021 - codexgq, Inc.
