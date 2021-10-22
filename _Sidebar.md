@@ -1,1 +1,1 @@
-[Official website](https://codex.gq/)
+[`codex.gq`](https://codex.gq/)
