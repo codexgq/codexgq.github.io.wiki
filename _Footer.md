@@ -1,1 +1,1 @@
-Copyright © 2014-2021 - codexgq, Inc.
+Copyright © 2014-2021 - _codexgq - Moving The Web_
