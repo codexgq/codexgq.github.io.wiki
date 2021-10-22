@@ -1,4 +1,4 @@
-# Welcome to the `codexgq` wiki on GitHub!
+# Welcome to the _codexgq_ wiki on GitHub!
 
 ***
 Keep calm and code,
