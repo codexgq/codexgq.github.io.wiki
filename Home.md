@@ -2,5 +2,5 @@
 
 Keep calm and code,
 <p>See you in the Cloud,</p>
-<p>And we'll be there moving the Web,</p>
+<p>And we'll be there moving the web,</p>
 <p>'cause code is a poetry!</p>
